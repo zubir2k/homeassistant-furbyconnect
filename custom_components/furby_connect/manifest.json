@@ -7,6 +7,10 @@
       "connectable": true
     }
   ],
+  "categories": [
+    "media_entertainment",
+    "lighting"
+  ],
   "codeowners": [
     "@zubir2k"
   ],
@@ -20,5 +24,5 @@
   "issue_tracker": "https://github.com/zubir2k/homeassistant-furbyconnect/issues",
   "quality_scale": "silver",
   "requirements": [],
-  "version": "0.1.12"
+  "version": "0.1.13"
 }
