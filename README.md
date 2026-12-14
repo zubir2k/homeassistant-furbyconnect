@@ -1,4 +1,4 @@
-![Furby Connect](custom_components/furby_connect/brand/logo@2x.png)
+![Furby Connect](custom_components/furby_connect/brand/logo.png)
 ## Furby Connect for Home Assistant
 ![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-furbyconnect?style=social)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
