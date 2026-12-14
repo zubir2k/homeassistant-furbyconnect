@@ -22,6 +22,9 @@
   "integration_type": "device",
   "iot_class": "local_polling",
   "issue_tracker": "https://github.com/zubir2k/homeassistant-furbyconnect/issues",
+  "loggers": [
+    "custom_components.furby_connect"
+  ],
   "quality_scale": "silver",
   "requirements": [],
   "version": "0.1.13"

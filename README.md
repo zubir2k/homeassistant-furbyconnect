@@ -76,6 +76,12 @@ logger:
 - **Awake but polls fail:** Furby is dozing, or your proxy is out of free connection slots. The integration backs off and retries on its own.
 - **Not discovered:** wake Furby and check that your proxy is connectable (`active: true`).
 
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, select **Furby Connect**, open the three-dot menu on the entry, and click **Delete**.
+2. Open **HACS** (or **Settings > Marketplace** on HA 2026.11+), find **Furby Connect**, and select **Remove**.
+3. Restart Home Assistant.
+
 ## Credits
 - [Jeija/bluefluff](https://github.com/Jeija/bluefluff) for the original Furby Connect Bluetooth research.
 
