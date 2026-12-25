@@ -1,10 +1,10 @@
 ![Furby Connect](custom_components/furby_connect/brand/logo.png)
 ## Furby Connect for Home Assistant
-![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-furbyconnect?style=social)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
-[![hacs_badge](https://img.shields.io/badge/HACS-Integration-41BDF5.svg)](https://github.com/hacs/integration)
-![GitHub all releases](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Download%20Count&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.furby_connect.total)
-[![Buy](https://img.shields.io/badge/Belanja-Coffee-yellow.svg)](https://zubirco.de/buymecoffee)
+[![GitHub Repo stars](https://raw.githubusercontent.com/zubir2k/homeassistant-furbyconnect/badges/stars.svg)](https://github.com/zubir2k/homeassistant-furbyconnect/stargazers)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-furbyconnect/badges/hacs-default.svg)](https://github.com/hacs/default)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-furbyconnect/badges/hacs-integration.svg)](https://github.com/hacs/integration)
+[![Download Count](https://raw.githubusercontent.com/zubir2k/homeassistant-furbyconnect/badges/installs.svg)](https://analytics.home-assistant.io/)
+[![Buy](https://raw.githubusercontent.com/zubir2k/homeassistant-furbyconnect/badges/belanja-coffee.svg)](https://zubirco.de/buymecoffee)
 [![Github Releases](https://img.shields.io/github/v/release/zubir2k/homeassistant-furbyconnect)](https://github.com/zubir2k/homeassistant-furbyconnect/releases)
 
 Bring your old **Furby Connect** (Hasbro, 2016) into Home Assistant. See its mood and needs, feed or heal it, and change its antenna colour. It's fully local over Bluetooth, through your HA adapter or **ESPHome Bluetooth proxies**.
