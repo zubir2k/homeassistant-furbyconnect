@@ -87,3 +87,13 @@ logger:
 
 ## Disclaimer
 Furby and Furby Connect are trademarks of Hasbro, Inc. This project is not affiliated with, endorsed by, or sponsored by Hasbro. The icon and logo are original artwork.
+
+## 📢 Join us
+
+<a href="https://home-assistant.my">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://home-assistant.my/badge/ha-malaysia-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://home-assistant.my/badge/ha-malaysia.png">
+    <img alt="Home Assistant Malaysia" src="https://home-assistant.my/badge/ha-malaysia.png" width="240">
+  </picture>
+</a>
